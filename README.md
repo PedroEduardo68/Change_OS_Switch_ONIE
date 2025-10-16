@@ -15,7 +15,7 @@
 
 1. Preparar o Pendrive
    
--Formatar em FAT32
+- Formatar em FAT32
 - Copiar os arquivos abaixo para a raiz do pendrive:
 
 ```bash
